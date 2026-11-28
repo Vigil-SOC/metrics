@@ -1,6 +1,6 @@
 login,account_type,is_bot,commits,additions,deletions,first_week,last_week
-claude,User,true,1513,852245,619092,2026-03-08,2026-11-22
-samarmstrong,User,false,1286,516239,425179,2026-08-02,2026-11-22
+claude,User,true,1520,854338,619318,2026-03-08,2026-11-22
+samarmstrong,User,false,1292,517825,425354,2026-08-02,2026-11-22
 cursoragent,User,true,619,407389,247947,2026-06-28,2026-11-22
 G-r-ay,User,false,579,216011,73389,2026-06-07,2026-11-22
 craig-dt,User,false,295,358498,195663,2026-06-21,2026-11-22
@@ -12,7 +12,7 @@ dependabot[bot],Bot,true,45,3131,3243,2026-08-09,2026-11-22
 CryptoJones,User,false,39,6636,2687,2026-05-17,2026-10-04
 mattmorr1,User,false,37,262169,259498,2026-03-29,2026-08-30
 vigil-release-please[bot],Bot,true,35,1781,282,2026-05-24,2026-11-22
-epowell101,User,false,21,1828,198,2026-03-15,2026-11-22
+epowell101,User,false,22,2335,249,2026-03-15,2026-11-22
 krmayankb,User,false,11,25915,19456,2026-03-15,2026-10-11
 joshuacox,User,false,10,15415,550,2026-08-16,2026-10-18
 github-actions[bot],Bot,true,9,9,8,2026-11-01,2026-11-22
