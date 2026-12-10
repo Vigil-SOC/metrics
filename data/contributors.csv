@@ -1,13 +1,13 @@
 login,account_type,is_bot,commits,additions,deletions,first_week,last_week
-claude,User,true,1776,917665,630102,2026-03-08,2026-12-06
+claude,User,true,1782,918736,630202,2026-03-08,2026-12-06
 samarmstrong,User,false,1318,525956,426650,2026-08-02,2026-11-29
 cursoragent,User,true,623,408688,248025,2026-06-28,2026-11-29
 G-r-ay,User,false,584,216226,73428,2026-06-07,2026-12-06
-craig-dt,User,false,363,374209,197192,2026-06-21,2026-12-06
-vigil-factory[bot],Bot,true,163,39910,7174,2026-11-29,2026-12-06
+craig-dt,User,false,366,374946,197248,2026-06-21,2026-12-06
+vigil-factory[bot],Bot,true,170,41661,7668,2026-11-29,2026-12-06
 nestor-deeptempo,User,false,143,343802,256428,2026-05-17,2026-11-29
 mando222,User,false,135,207162,22217,2026-03-08,2026-06-07
-ShmalexM,User,false,100,22017,2932,2026-06-21,2026-12-06
+ShmalexM,User,false,107,23797,3384,2026-06-21,2026-12-06
 johnvanlowe,User,false,54,8591,3610,2026-05-17,2026-11-29
 dependabot[bot],Bot,true,49,3580,3796,2026-08-09,2026-12-06
 CryptoJones,User,false,41,6784,2714,2026-05-17,2026-12-06
@@ -40,4 +40,5 @@ pollychen-lab,User,false,1,0,419,2026-07-26,2026-07-26
 antoine-leclef,User,false,1,33,2,2026-09-06,2026-09-06
 hubert-s,User,false,1,253,78,2026-06-07,2026-06-07
 t0rnad3,User,false,1,2121,714,2026-05-17,2026-05-17
+rich-cytect,User,false,1,180,30,2026-12-06,2026-12-06
 glennbarrett,User,false,1,172,172,2026-04-26,2026-04-26
