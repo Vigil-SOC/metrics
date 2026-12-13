@@ -1,10 +1,10 @@
 login,account_type,is_bot,commits,additions,deletions,first_week,last_week
-claude,User,true,1820,933375,633948,2026-03-08,2026-12-13
+claude,User,true,1836,936556,634587,2026-03-08,2026-12-13
 samarmstrong,User,false,1318,525956,426650,2026-08-02,2026-11-29
 cursoragent,User,true,623,408688,248025,2026-06-28,2026-11-29
 G-r-ay,User,false,584,216226,73428,2026-06-07,2026-12-06
-craig-dt,User,false,366,374946,197248,2026-06-21,2026-12-06
-vigil-factory[bot],Bot,true,209,56312,11417,2026-11-29,2026-12-13
+craig-dt,User,false,372,376981,197346,2026-06-21,2026-12-13
+vigil-factory[bot],Bot,true,219,57458,11958,2026-11-29,2026-12-13
 nestor-deeptempo,User,false,143,343802,256428,2026-05-17,2026-11-29
 mando222,User,false,135,207162,22217,2026-03-08,2026-06-07
 ShmalexM,User,false,107,23797,3384,2026-06-21,2026-12-06
@@ -38,7 +38,7 @@ cyforkk,User,false,1,3,6,2026-07-26,2026-07-26
 tomatotomata,User,false,1,1484,1920,2026-07-26,2026-07-26
 pollychen-lab,User,false,1,0,419,2026-07-26,2026-07-26
 sud03rs,User,false,1,110,2,2026-09-20,2026-09-20
-hubert-s,User,false,1,253,78,2026-06-07,2026-06-07
 antoine-leclef,User,false,1,33,2,2026-09-06,2026-09-06
+hubert-s,User,false,1,253,78,2026-06-07,2026-06-07
 t0rnad3,User,false,1,2121,714,2026-05-17,2026-05-17
 glennbarrett,User,false,1,172,172,2026-04-26,2026-04-26
