@@ -1,9 +1,9 @@
 login,account_type,is_bot,commits,additions,deletions,first_week,last_week
-claude,User,true,2376,1157815,725575,2026-03-08,2026-12-27
+claude,User,true,2385,1159186,725899,2026-03-08,2026-12-27
 samarmstrong,User,false,1318,525956,426650,2026-08-02,2026-11-29
-vigil-factory[bot],Bot,true,728,270144,100819,2026-11-29,2026-12-27
+vigil-factory[bot],Bot,true,737,271515,101143,2026-11-29,2026-12-27
 cursoragent,User,true,671,428196,301743,2026-06-28,2026-12-20
-craig-dt,User,false,600,453006,261000,2026-06-21,2026-12-20
+craig-dt,User,false,609,454377,261324,2026-06-21,2026-12-27
 G-r-ay,User,false,591,217375,73698,2026-06-07,2026-12-20
 nestor-deeptempo,User,false,166,352628,261108,2026-05-17,2026-12-20
 ShmalexM,User,false,135,24546,4885,2026-06-21,2026-12-13
